@@ -1,0 +1,124 @@
+
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Таблицы базы данных</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f6f8;
+                margin: 0;
+                padding: 30px;
+                color: #222;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            h1 {
+                text-align: center;
+                color: #2c3e50;
+                margin-bottom: 30px;
+            }
+
+            h2 {
+                margin-top: 35px;
+                color: #2c3e50;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                background-color: white;
+                margin-bottom: 25px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+                border-radius: 10px;
+                overflow: hidden;
+            }
+
+            th {
+                background-color: #3498db;
+                color: white;
+                padding: 12px;
+                text-align: left;
+            }
+
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+            }
+
+            tr:hover {
+                background-color: #f1f1f1;
+            }
+
+            .note {
+                background-color: white;
+                padding: 15px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+                margin-bottom: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Таблицы базы данных SQLite</h1>
+
+            <div class="note">
+                В проекте используется база данных <b>expenses_clean.db</b>.
+                Ниже представлены таблицы, созданные в базе данных проекта.
+            </div>
+
+            
+    <h2>Таблица users — пользователи</h2>
+    <table>
+        <tr>
+            <th>id</th><th>telegram_id</th><th>username</th><th>created_at</th>
+        </tr>
+        <tr><td>1</td><td>603534256</td><td>tanyushikkkkkkk</td><td>2026-04-28 16:17:07</td></tr>
+    </table>
+    
+            
+    <h2>Таблица categories — категории</h2>
+    <table>
+        <tr>
+            <th>id</th><th>name</th>
+        </tr>
+        <tr><td>1</td><td>учеба</td></tr><tr><td>2</td><td>транспорт</td></tr><tr><td>3</td><td>еда</td></tr><tr><td>6</td><td>продукты</td></tr>
+    </table>
+    
+            
+    <h2>Таблица expenses — расходы</h2>
+    <table>
+        <tr>
+            <th>id</th><th>user_id</th><th>amount</th><th>category</th><th>comment</th><th>created_at</th>
+        </tr>
+        <tr><td>9</td><td>1</td><td>350.0</td><td>еда</td><td>обед</td><td>2026-04-28 17:12:02</td></tr><tr><td>10</td><td>1</td><td>120.0</td><td>транспорт</td><td>автобус</td><td>2026-04-28 17:12:22</td></tr><tr><td>11</td><td>1</td><td>250.0</td><td>продукты</td><td>молоко</td><td>2026-04-28 17:12:25</td></tr>
+    </table>
+    
+            
+    <h2>Таблица budgets — бюджеты</h2>
+    <table>
+        <tr>
+            <th>id</th><th>user_id</th><th>category</th><th>limit_amount</th><th>month</th>
+        </tr>
+        <tr><td>1</td><td>1</td><td>еда</td><td>5000.0</td><td>2026-04</td></tr>
+    </table>
+    
+            
+    <h2>Таблица reports — отчеты</h2>
+    <table>
+        <tr>
+            <th>id</th><th>user_id</th><th>month</th><th>total_amount</th><th>created_at</th>
+        </tr>
+        <tr><td>1</td><td>1</td><td>2026-04</td><td>720.0</td><td>2026-04-28 17:13:43</td></tr>
+    </table>
+    
+        </div>
+    </body>
+    </html>
+    
